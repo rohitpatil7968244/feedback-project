@@ -1,0 +1,44 @@
+body {
+  font-family: Arial;
+  background-color: #f4f6f8;
+  text-align: center;
+}
+
+h2 {
+  margin-top: 20px;
+}
+
+table {
+  margin: 20px auto;
+  border-collapse: collapse;
+  width: 80%;
+  background: white;
+}
+
+th, td {
+  padding: 10px;
+  border: 1px solid #ccc;
+}
+
+th {
+  background-color: #2b7cff;
+  color: white;
+}
+
+tr:nth-child(even) {
+  background-color: #f2f2f2;
+}
+
+a {
+  display: inline-block;
+  margin: 15px;
+  text-decoration: none;
+  color: white;
+  background-color: #2b7cff;
+  padding: 10px 15px;
+  border-radius: 5px;
+}
+
+a:hover {
+  background-color: #1a5edb;
+}
